@@ -1,0 +1,7 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^convite/([A-Za-z0-9_-]+)/?$ registro.php?convite=$1 [L,QSA]
+RewriteRule ^registro/([A-Za-z0-9_-]+)/?$ registro.php?convite=$1 [L,QSA]
+RewriteRule ^registro/?$ registro.php [L,QSA]

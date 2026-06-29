@@ -1,0 +1,1 @@
+(function(){const key='codtec-theme';const html=document.documentElement;const saved=localStorage.getItem(key)||'dark';if(saved==='light'){html.classList.add('light');}window.toggleCodtecTheme=function(){html.classList.toggle('light');localStorage.setItem(key,html.classList.contains('light')?'light':'dark');};})();
